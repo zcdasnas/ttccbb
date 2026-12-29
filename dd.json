@@ -1,1 +1,8 @@
-
+{
+  "is_regular_notice": "1",
+  "regular_notice": "Text",
+  "is_emergency_notice": "1",
+  "emergency_notice": "Text",
+  "is_pop_notice": "1",
+  "pop_notice": "Text"
+}
