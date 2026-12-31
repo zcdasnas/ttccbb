@@ -1,6 +1,18 @@
 {
-  "is_regular_notice": "1",
-  "regular_notice": "Text",
+  "regular_notice": [
+    {
+      "is_notice": "1",
+      "notice_title": "প্রথম নোটিশ",
+      "notice_text": "এখানে প্রথম নোটিশের বিস্তারিত লেখা থাকবে।",
+      "notice_url": "https://example.com/notice-1"
+    },
+    {
+      "is_notice": "1",
+      "notice_title": "দ্বিতীয় নোটিশ",
+      "notice_text": "এখানে দ্বিতীয় নোটিশের বিস্তারিত লেখা থাকবে।",
+      "notice_url": "https://example.com/notice-2"
+    }
+  ],
   "is_emergency_notice": "1",
   "emergency_notice": "URL",
   "is_pop_notice": "1",
